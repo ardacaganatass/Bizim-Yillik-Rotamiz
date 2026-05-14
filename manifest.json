@@ -1,0 +1,24 @@
+{
+  "name": "Bizim Yıllık Rotamız",
+  "short_name": "Yıllık Rotamız",
+  "description": "Yıl dönümümüze özel romantik mini oyun.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f7efe7",
+  "theme_color": "#f7efe7",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
